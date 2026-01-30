@@ -7,7 +7,7 @@
 **ISBN:** 978-80-11-08018-1  
 
 **GitHub Repository:**  
-https://github.com/101researchgroup/HR15---Field-Based-Computational-Units-(Quansistor)
+https://github.com/101researchgroup/HR15---Field-Based-Computational-Units-Quansistor-
 
 ## Status
 Formal research document.
